@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Login | Little Loom Studio</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <style>
+    .notice.error {
+      background: #fde8e4;
+      color: #b33927;
+      border: 1px solid #f9c2b9;
+      display: block;
+      margin-bottom: 16px;
+      padding: 12px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    .notice.success {
+      background: #e4f0e2;
+      color: #2b5738;
+      border: 1px solid #c2e2be;
+      display: block;
+      margin-bottom: 16px;
+      padding: 12px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    .demo-login-box {
+      margin-top: 18px;
+      padding: 14px;
+      background: #f4efe6;
+      border: 1px dashed var(--line);
+      border-radius: 6px;
+      text-align: center;
+    }
+    .demo-login-box p {
+      margin: 0 0 8px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .button.demo-btn {
+      background: #e9785c;
+      width: 100%;
+      padding: 11px;
+      font-size: 13px;
+      transition: background 0.2s;
+    }
+    .button.demo-btn:hover {
+      background: #d46348;
+    }
+    .login-note a {
+      color: var(--forest);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <div class="brand">
+      <span class="brand-mark">L</span>
+      <span>Nisant Tex / Studio</span>
+    </div>
+    <h1>Welcome back.</h1>
+    <p>Sign in to manage the collection, appointments, and customer conversations.</p>
+
+    <div id="login-notice" class="notice"></div>
+
+    <form id="admin-login-form" data-admin-login>
+      <div class="field">
+        <label for="email">Email address</label>
+        <input id="email" type="email" value="studio@littleloom.com" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" value="password" required autocomplete="current-password">
+      </div>
+      <button class="button" id="login-submit-btn" type="submit">Sign in to studio →</button>
+    </form>
+
+    <div class="demo-login-box">
+      <p>Store Owner Quick Access:</p>
+      <button class="button demo-btn" id="one-click-demo-login" type="button">⚡ Instant 1-Click Login</button>
+    </div>
+
+    <p class="login-note">
+      <a href="../customer/index.html">← Back to Customer Store</a>
+    </p>
+  </main>
+  <script src="js/admin.js"></script>
+</body>
+</html>

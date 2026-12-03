@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Loom | Kids Fashion Store (Meesho & Amazon Style)</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Sticky Main Header -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <img src="images/logo.jpg" alt="Nisant Tex Logo" class="logo-img">
+        <div>
+          <div>Nisant Tex</div>
+          <span class="logo-tag">Kids Fashion Store</span>
+        </div>
+      </a>
+
+      <!-- Live Search Bar (Flipkart / Amazon / Meesho style) -->
+      <div class="search-container">
+        <div class="search-form">
+          <input type="text" class="search-input" placeholder="Search 20+ kids outfits, dresses, kurta sets, jackets..." aria-label="Search outfits">
+          <button type="button" class="search-btn" title="Search">🔍</button>
+        </div>
+      </div>
+
+      <!-- Header Action Buttons -->
+      <div class="header-actions">
+        <nav class="nav-links">
+          <a class="active" href="index.html">Home</a>
+          <a href="boys.html">Boys (11)</a>
+          <a href="girls.html">Girls (11)</a>
+          <a href="booking.html">Book Visit</a>
+          <a href="chat.html">Live Chat</a>
+        </nav>
+
+        <button class="action-btn" data-open-wishlist title="View Wishlist">
+          <span>❤️</span>
+          <span class="badge-count" data-wishlist-count>0</span>
+        </button>
+
+        <button class="action-btn" data-open-orders title="View My Orders">
+          <span>📦</span>
+          <span>Orders</span>
+          <span class="badge-count" data-orders-count>0</span>
+        </button>
+
+        <button class="action-btn cart-btn" data-open-cart title="Open Cart">
+          <span>🛒</span>
+          <span>Cart</span>
+          <span class="badge-count" data-cart-count>0</span>
+        </button>
+
+        <!-- User Account Button -->
+        <button class="action-btn" id="user-account-btn" onclick="openAuthModal()" title="Login / My Account" style="font-size:12px;background:#f3f5ee;min-width:80px;">
+          <span id="user-btn-icon">👤</span>
+          <span id="user-btn-label">Login</span>
+        </button>
+
+        <a class="action-btn" href="../admin/login.html" title="Store Studio Admin" style="font-size:12px;background:#f3f5ee;">
+          <span>⚙️ Admin</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Navigation Sub-bar (Meesho / Flipkart Pills) -->
+  <nav class="sub-nav" aria-label="Category tabs">
+    <div class="sub-nav-wrap">
+      <button class="cat-pill active" data-cat="All">⭐ All Deals (22)</button>
+      <button class="cat-pill" data-cat="Boys">👦 Boys Collection (11)</button>
+      <button class="cat-pill" data-cat="Girls">👧 Girls Collection (11)</button>
+      <button class="cat-pill" data-filter="Everyday">👕 Everyday Wear</button>
+      <button class="cat-pill" data-filter="Sets">👔 Co-ord Sets</button>
+      <button class="cat-pill" data-filter="Occasion">✨ Festive & Occasion</button>
+      <button class="cat-pill" data-filter="Layers">🧥 Jackets & Layers</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <span class="hero-tag">Special Festive Collection 2026</span>
+        <h1>Thoughtful clothes for little adventures.</h1>
+        <p>Pure breathable cotton, artisan craftsmanship, joyful colors, and generous room to move, play, and grow.</p>
+        <div class="hero-btn-row">
+          <a class="btn-primary" href="boys.html">👦 Shop Boys (11 items)</a>
+          <a class="btn-secondary" href="girls.html">👧 Shop Girls (11 items)</a>
+          <button class="btn-secondary" data-open-cart>🛒 View My Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Perks Bar -->
+    <section class="trust-bar" style="grid-template-columns:1fr;max-width:340px;">
+      <div class="trust-item">
+        <div class="trust-icon">🌿</div>
+        <div>
+          <h4>100% Organic Soft Cotton</h4>
+          <p>Hypoallergenic &amp; baby-safe dyes</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Header Toolbar -->
+    <section class="catalog-header">
+      <div class="catalog-title">
+        <h2>Explore The Kids Collection</h2>
+        <p data-result-count>Showing 22 of 22 items</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="filters">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="Everyday">Everyday</button>
+          <button class="filter" data-filter="Sets">Sets</button>
+          <button class="filter" data-filter="Occasion">Occasion</button>
+          <button class="filter" data-filter="Layers">Layers</button>
+        </div>
+
+        <select class="sort-select" aria-label="Sort collection">
+          <option value="featured">✨ Featured Deals</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">★ Highest Customer Rating</option>
+          <option value="discount">🔥 Biggest Discount</option>
+        </select>
+
+        <button type="button" class="add-product-btn" onclick="openAddProductModal()" title="Add a new product to the store">
+          ＋ Add Product
+        </button>
+      </div>
+    </section>
+
+    <!-- 22 Products Grid (11 Boys, 11 Girls) -->
+    <section class="product-grid" data-products data-category="All"></section>
+  </main>
+
+  <!-- Sliding Shopping Cart Drawer (Meesho/Amazon Style) -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay">
+    <div class="cart-drawer">
+      <div class="drawer-header">
+        <h3>🛒 Shopping Cart (<span data-cart-count>0</span>)</h3>
+        <button id="cart-drawer-close" class="drawer-close" title="Close cart">✕</button>
+      </div>
+
+      <div id="cart-drawer-items" class="drawer-items"></div>
+
+      <div id="cart-drawer-footer" class="drawer-footer" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="color:white;margin-bottom:12px;">
+            <img src="images/logo.jpg" alt="Nisant Tex Logo" class="logo-img" style="filter:brightness(0) invert(1);">
+            <span>Nisant Tex</span>
+          </div>
+          <p>Carefully tailored children's clothing crafted with love, natural breathable textiles, and gentle silhouettes for little ones aged 2Y to 12Y.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop Collections</h4>
+          <ul>
+            <li><a href="boys.html">👦 Boys Outfits (11 items)</a></li>
+            <li><a href="girls.html">👧 Girls Outfits (11 items)</a></li>
+            <li><a href="index.html">🔥 Festive Deals & Combos</a></li>
+            <li><a href="booking.html">📅 Custom Fitting Studio</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#" onclick="openOrdersModal(); return false;">📦 Track My Order</a></li>
+            <li><a href="chat.html">💬 Live Stylist Chat</a></li>
+            <li><a href="booking.html">📍 Studio Visit Appointment</a></li>
+            <li><a href="#">🚚 Shipping & Return Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Studio Workspace</h4>
+          <p>12 Silk Weaver Lane, Textiles District<br>Open Tue-Sat: 10:00 AM – 5:00 PM</p>
+          <p style="margin-top:10px;"><a href="../admin/login.html" style="color:var(--coral);font-weight:700;">🔐 Store Studio Login →</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nisant Tex. All rights reserved. Made for playful memories.</span>
+        <span>Secure Payments: UPI · Cards · 100% Encrypted</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

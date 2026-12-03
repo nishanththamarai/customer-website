@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Studio Visit | Little Loom</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .form-layout { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; padding: 48px 0; align-items: start; }
+    .form-box { background: white; padding: 36px; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+    .form-message { display: none; margin-top: 18px; padding: 14px; background: #eefbf3; color: var(--green); border-radius: 8px; font-weight: 600; font-size: 14px; border: 1px solid #b8eec8; }
+    @media (max-width: 800px) { .form-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Main Header -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">N</span>
+        <div>
+          <div>Nisant Tex</div>
+          <span class="logo-tag">Kids Fashion Store</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="boys.html">Boys (11)</a>
+          <a href="girls.html">Girls (11)</a>
+          <a class="active" href="booking.html">Book Visit</a>
+          <a href="chat.html">Live Chat</a>
+        </nav>
+
+        <button class="action-btn cart-btn" data-open-cart title="Open Cart">
+          <span>🛒</span>
+          <span>Cart</span>
+          <span class="badge-count" data-cart-count>0</span>
+        </button>
+
+        <a class="action-btn" href="../admin/login.html" title="Store Studio Admin" style="font-size:12px;background:#f3f5ee;">
+          <span>⚙️ Admin</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-layout">
+      <div>
+        <span class="hero-tag" style="background:var(--forest);">Private Studio Experience</span>
+        <h1 style="font-family:var(--serif);font-size:36px;color:var(--forest);margin:12px 0 16px;">Finding the right fit is easier together.</h1>
+        <p style="color:var(--muted);line-height:1.7;margin-bottom:24px;">Visit our cozy design studio for a personalized fitting session. Touch our 100% natural fabrics, mix and match colors, and let your kids try on their favorites in a playful, relaxed setting.</p>
+
+        <div style="background:white;padding:22px;border-radius:12px;border:1px solid var(--line);margin-bottom:20px;">
+          <h4 style="font-size:15px;color:var(--forest);margin-bottom:6px;">🕒 Studio Hours</h4>
+          <p style="font-size:13px;color:var(--muted);">Tuesday to Saturday: 10:00 am – 5:00 pm<br>Sunday & Monday: Closed for weaving</p>
+        </div>
+
+        <div style="background:white;padding:22px;border-radius:12px;border:1px solid var(--line);">
+          <h4 style="font-size:15px;color:var(--forest);margin-bottom:6px;">📍 Studio Location</h4>
+          <p style="font-size:13px;color:var(--muted);">12 Silk Weaver Lane, Textiles District<br>Parking available on premises</p>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h3 style="font-family:var(--serif);font-size:22px;color:var(--forest);margin-bottom:6px;">Request Fitting Appointment</h3>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:20px;">We'll confirm your slot within 2 hours.</p>
+
+        <form class="checkout-form" data-form>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input id="name" name="name" required placeholder="e.g. Maya Thompson">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input id="email" name="email" type="email" required placeholder="maya@example.com">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="date">Preferred Date *</label>
+              <input id="date" name="date" type="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time Slot *</label>
+              <select id="time" name="time">
+                <option>10:00 am - 11:30 am</option>
+                <option>12:00 pm - 1:30 pm</option>
+                <option>2:00 pm - 3:30 pm</option>
+                <option>4:00 pm - 5:30 pm</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="details">Special Preferences / Outfits to Try</label>
+            <textarea id="details" name="details" placeholder="Child's age, specific collection items (Boys/Girls), festive occasion..."></textarea>
+          </div>
+
+          <button class="btn-checkout" type="submit">
+            Confirm Appointment Request →
+          </button>
+
+          <p class="form-message">
+            ✓ Your appointment request has been scheduled! We will send a confirmation email with directions.
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Sliding Shopping Cart Drawer -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay">
+    <div class="cart-drawer">
+      <div class="drawer-header">
+        <h3>🛒 Shopping Cart (<span data-cart-count>0</span>)</h3>
+        <button id="cart-drawer-close" class="drawer-close" title="Close cart">✕</button>
+      </div>
+      <div id="cart-drawer-items" class="drawer-items"></div>
+      <div id="cart-drawer-footer" class="drawer-footer" style="display:none;"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boys Collection (11 Outfits) | Little Loom</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Sticky Main Header -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">N</span>
+        <div>
+          <div>Nisant Tex</div>
+          <span class="logo-tag">Kids Fashion Store</span>
+        </div>
+      </a>
+
+      <!-- Live Search Bar -->
+      <div class="search-container">
+        <div class="search-form">
+          <input type="text" class="search-input" placeholder="Search boys shirts, kurta sets, jackets, overalls..." aria-label="Search boys outfits">
+          <button type="button" class="search-btn" title="Search">🔍</button>
+        </div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="boys.html">Boys (11)</a>
+          <a href="girls.html">Girls (11)</a>
+          <a href="booking.html">Book Visit</a>
+          <a href="chat.html">Live Chat</a>
+        </nav>
+
+        <button class="action-btn" data-open-wishlist title="View Wishlist">
+          <span>❤️</span>
+          <span class="badge-count" data-wishlist-count>0</span>
+        </button>
+
+        <button class="action-btn" data-open-orders title="View My Orders">
+          <span>📦</span>
+          <span>Orders</span>
+          <span class="badge-count" data-orders-count>0</span>
+        </button>
+
+        <button class="action-btn cart-btn" data-open-cart title="Open Cart">
+          <span>🛒</span>
+          <span>Cart</span>
+          <span class="badge-count" data-cart-count>0</span>
+        </button>
+
+        <a class="action-btn" href="../admin/login.html" title="Store Studio Admin" style="font-size:12px;background:#f3f5ee;">
+          <span>⚙️ Admin</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sub-category Filter Navigation -->
+  <nav class="sub-nav" aria-label="Category tabs">
+    <div class="sub-nav-wrap">
+      <a class="cat-pill" href="index.html">← All Collections</a>
+      <button class="cat-pill active" data-filter="All">👦 All Boys Wear (11)</button>
+      <button class="cat-pill" data-filter="Everyday">👕 Everyday Twill & Linen</button>
+      <button class="cat-pill" data-filter="Sets">👔 Co-ord Sets & Overalls</button>
+      <button class="cat-pill" data-filter="Occasion">✨ Ethnic Kurtas & Blazers</button>
+      <button class="cat-pill" data-filter="Layers">🧥 Jackets & Hoodies</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="catalog-header" style="margin-top:28px;">
+      <div class="catalog-title">
+        <h2>👦 The Boys Collection (11 Curated Outfits)</h2>
+        <p data-result-count>Showing 11 of 11 items</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="filters">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="Everyday">Everyday</button>
+          <button class="filter" data-filter="Sets">Sets</button>
+          <button class="filter" data-filter="Occasion">Occasion</button>
+          <button class="filter" data-filter="Layers">Layers</button>
+        </div>
+
+        <select class="sort-select" aria-label="Sort boys collection">
+          <option value="featured">✨ Featured Deals</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">★ Highest Customer Rating</option>
+          <option value="discount">🔥 Biggest Discount</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- 11 Boys Products Grid -->
+    <section class="product-grid" data-products data-category="Boys"></section>
+  </main>
+
+  <!-- Sliding Shopping Cart Drawer -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay">
+    <div class="cart-drawer">
+      <div class="drawer-header">
+        <h3>🛒 Shopping Cart (<span data-cart-count>0</span>)</h3>
+        <button id="cart-drawer-close" class="drawer-close" title="Close cart">✕</button>
+      </div>
+      <div id="cart-drawer-items" class="drawer-items"></div>
+      <div id="cart-drawer-footer" class="drawer-footer" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Little Loom Inc. · 11 Boys Designer Outfits</span>
+        <span><a href="girls.html" style="color:var(--coral);">Shop Girls Collection →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
