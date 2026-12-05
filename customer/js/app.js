@@ -1,5 +1,5 @@
 ﻿// Little Loom Customer Storefront - E-Commerce Engine (Meesho / Amazon / Flipkart Style)
-const API_BASE = window.location.origin.includes('5000') ? window.location.origin : 'http://localhost:5000';
+const API_BASE = 'https://nisant-tex-backend.onrender.com';
 
 // 22 comprehensive initial products (11 Boys, 11 Girls)
 const defaultProducts = [
