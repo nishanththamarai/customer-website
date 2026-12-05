@@ -1,5 +1,5 @@
 // Little Loom Studio Admin JavaScript
-const API_BASE = window.location.origin.includes('5000') ? window.location.origin : 'http://localhost:5000';
+const API_BASE = 'https://nisant-tex-backend.onrender.com';
 
 function getAuthToken() {
   return localStorage.getItem('littleloom_token') || '';
